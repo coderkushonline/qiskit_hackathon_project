@@ -39,7 +39,8 @@ In this step, we will compare and judge our results. We will be calculating thre
 
 ---
 
-
+### Observation
+![visualization_graph](QubitGuard_Results.png)
 
 ## Conclusion
 
